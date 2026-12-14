@@ -39,22 +39,3 @@ export const CONTACT_MESSAGE = {
   label: "send message",
   value: "open form",
 }
-
-export const CONTACT_SOCIALS = [
-  {
-    label: "GitHub",
-    href: "https://github.com/fazle-rabbi-dev",
-  },
-  {
-    label: "LinkedIn",
-    href: "https://www.linkedin.com/in/fazlerabbidev",
-  },
-  {
-    label: "X (Twitter)",
-    href: "https://x.com/fazle_rabbi_dev",
-  },
-  {
-    label: "Facebook",
-    href: "https://facebook.com/fazlerabbidev",
-  },
-]

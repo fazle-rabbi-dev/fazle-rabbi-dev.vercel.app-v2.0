@@ -3,12 +3,10 @@
 import { ArrowRight } from "lucide-react"
 
 import { useContactStore } from "@/stores/contact-store"
-import { cn } from "@/lib/utils"
 import {
   CONTACT_HEADER,
   CONTACT_MESSAGE,
   CONTACT_METHODS,
-  CONTACT_SOCIALS,
 } from "@/constants/contact"
 
 export function Contact() {
@@ -24,7 +22,7 @@ export function Contact() {
       <div className="mt-10 grid gap-10 md:grid-cols-12 md:gap-16 ">
         {/* Headline */}
         <div className="md:col-span-5 flex flex-col justify-center items-center md:justify-start md:items-start">
-          <h2 className="big-heading font-bold">
+          <h2 className="big-heading font-bold text-center md:text-left">
             {CONTACT_HEADER.headingFirst}{" "}
             {CONTACT_HEADER.headingSecond}{" "}
             <span className="text-blue-600">{CONTACT_HEADER.headingAccent}</span>
@@ -43,7 +41,7 @@ export function Contact() {
                 href={method.href}
                 target={method.external ? "_blank" : undefined}
                 rel={method.external ? "noreferrer" : undefined}
-                className="group flex-center justify-between gap-4 border border-border px-5 py-4 transition-colors hover:border-blue-600"
+                className="group flex-center justify-between gap-4 border border-foreground/10 px-5 py-4 transition-colors hover:border-blue-600"
               >
                 <span className="font-mono  text-muted-foreground transition-colors group-hover:text-blue-600">
                   {method.label}
@@ -61,7 +59,7 @@ export function Contact() {
             <button
               type="button"
               onClick={open}
-              className="group flex-center w-full cursor-pointer justify-between gap-4 border border-border px-5 py-4 text-left transition-colors hover:border-blue-600"
+              className="group flex-center w-full cursor-pointer justify-between gap-4 border border-foreground/10 px-5 py-4 text-left transition-colors hover:border-blue-600"
             >
               <span className="font-mono text-muted-foreground transition-colors group-hover:text-blue-600">
                 {CONTACT_MESSAGE.label}
@@ -74,25 +72,6 @@ export function Contact() {
                 />
               </span>
             </button>
-          </div>
-
-          {/* Socials - 2x2 divided grid on mobile, plain text row on desktop */}
-          <div className="mt-8 grid grid-cols-[repeat(2,minmax(0,1fr))] border border-border md:flex md:flex-wrap md:items-center md:gap-x-6 md:border-0">
-            {CONTACT_SOCIALS.map((social, index) => (
-              <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noreferrer"
-                className={cn(
-                  "flex-center min-w-0 border-border px-2.5 py-3 font-mono text-muted-foreground transition-colors hover:text-blue-600 md:gap-x-2 md:border-0 md:px-0 md:py-0 md:tracking-[0.12em]",
-                  index % 2 === 1 && "border-l",
-                  index > 1 && "border-t"
-                )}
-              >
-                <span className="min-w-0 truncate">{social.label}</span>
-              </a>
-            ))}
           </div>
         </div>
       </div>
