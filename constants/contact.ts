@@ -2,60 +2,59 @@ import { hero_profile } from "@/lib/portfolio-data"
 
 export const CONTACT_HEADER = {
   badge: "Contact",
-  titleBlack: "Have an idea?",
-  titleGray: "Let's build it.",
-  sideNote: "Tell me what you need. I'll reply as soon as I can.",
+  headingFirst: "Let's build",
+  headingSecond: "something",
+  headingAccent: "great.",
+  note: "Tell me about the project, timeline and budget. I reply within 24 hours.",
 }
 
 export type ContactMethod = {
   label: string
   value: string
   href: string
-  icon: "mail" | "whatsapp" | "telegram" | "phone"
+  external?: boolean
 }
 
 export const CONTACT_METHODS: ContactMethod[] = [
   {
-    label: "Email",
+    label: "email",
     value: hero_profile.email,
     href: `mailto:${hero_profile.email}`,
-    icon: "mail",
   },
   {
-    label: "WhatsApp",
+    label: "whatsapp",
     value: "fazlerabbi_dev",
     href: hero_profile.whatsapp,
-    icon: "whatsapp",
+    external: true,
   },
   {
-    label: "Telegram",
+    label: "telegram",
     value: "@fazlerabbidev",
     href: "https://t.me/fazlerabbidev",
-    icon: "telegram",
+    external: true,
   },
-  // {
-  //   label: "Phone",
-  //   value: "+62 812-5027-4043",
-  //   href: "tel:+6281250274043",
-  //   icon: "phone",
-  // },
 ]
 
-export const CONTACT_SOCIALS_LABEL = "Find me online"
-
-export const CONTACT_CARD = {
-  eyebrow: "Send a message",
-  heading: "Prefer to write it down?",
-  headingAccent: "write",
-  sub: "Describe your idea and I'll reply with a few questions and a plan.",
-  ctaLabel: "Send a message",
-  giantWord: "idea",
+export const CONTACT_MESSAGE = {
+  label: "send message",
+  value: "open form",
 }
 
-export const CONTACT_PROFILE = {
-  initial: "R",
-  avatar: "/avatar.webp",
-  name: "Rabbi",
-  role: "Software Developer",
-  location: "Bangladesh",
-}
+export const CONTACT_SOCIALS = [
+  {
+    label: "GitHub",
+    href: "https://github.com/fazle-rabbi-dev",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/fazlerabbidev",
+  },
+  {
+    label: "X (Twitter)",
+    href: "https://x.com/fazle_rabbi_dev",
+  },
+  {
+    label: "Facebook",
+    href: "https://facebook.com/fazlerabbidev",
+  },
+]

@@ -1,4 +1,5 @@
 import localFont from "next/font/local"
+import { JetBrains_Mono } from "next/font/google"
 import type { Metadata } from "next"
 
 import { Analytics } from "@vercel/analytics/next"
@@ -29,6 +30,12 @@ const switzer = localFont({
     },
   ],
   variable: "--font-sans",
+  display: "swap",
+})
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
   display: "swap",
 })
 
@@ -83,7 +90,12 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={cn("antialiased", "font-sans", switzer.variable)}
+      className={cn(
+        "antialiased",
+        "font-sans",
+        switzer.variable,
+        jetbrainsMono.variable
+      )}
     >
       <head>
         <meta
