@@ -50,7 +50,7 @@ export function Faq() {
               value={faq.question}
               className="border-b border-border"
             >
-              <AccordionTrigger className="py-5 text-base font-bold hover:no-underline [&_svg[data-slot=accordion-trigger-icon]]:hidden">
+              <AccordionTrigger className="py-5 text-sm font-bold hover:no-underline [&_svg[data-slot=accordion-trigger-icon]]:hidden">
                 {faq.question}
                 <span
                   aria-hidden
