@@ -46,7 +46,7 @@ export function About() {
         <div className="grid items-center gap-8 md:grid-cols-2">
           <div
             aria-hidden
-            className="flex-center max-h-fit justify-center overflow-hidden rounded-2xl bg-[#e9edff] select-none"
+            className="flex-center max-h-80  justify-center overflow-hidden rounded-2xl bg-[#e9edff] select-none"
           >
             {/* <span className="text-[10rem] leading-none font-extrabold tracking-tight text-white">
               {ABOUT_PROFILE.initial}
@@ -64,6 +64,9 @@ export function About() {
             <h3 className="heading-4 mt-4">{ABOUT_WHO.heading}</h3>
             <p className="mt-4 leading-6 tracking-wide text-muted-foreground">
               {ABOUT_WHO.para1}
+            </p>
+            <p className="mt-4 leading-6 tracking-wide text-muted-foreground">
+              {ABOUT_WHO.para2}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               {ABOUT_WHO.links.map((link) => (

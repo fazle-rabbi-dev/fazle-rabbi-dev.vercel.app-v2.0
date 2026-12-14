@@ -2,19 +2,19 @@ export const ABOUT_HEADER = {
   badge: "About me",
   titleBlack: "Meet Rabbi. ",
   // titleBlack: "A developer.",
-  titleGray: "Self-taught, always curious.",
+  titleGray: "A self-taught developer.",
   // titleGray: "with a human side.",
-  sideNote: "A bit about me, how I work, and what I care about.",
+  sideNote: "A bit about me, what i do, how I work.",
 }
 
 export const ABOUT_WHO = {
   badge: "Who I am",
   heading:
-    "I'm a software developer who enjoys building software that makes everyday life a little easier, including my own.",
+    "I'm a software developer focused on web development.",
   para1:
-    "I specialize in web development, mostly with the MERN stack and Next.js, and I also build mobile and desktop apps. What excites me most is creating something useful, even if it's a tiny app. I've built a prayer time app, a small calculator, and a YouTube video summarizer, and I use all of them myself. I want to bring software into every aspect of life.",
+    "I mainly build websites and web apps and rarely build mobile and desktop apps. I started learning web development in 2022 on a phone, and got my first laptop on Feb 28, 2025.",
   para2:
-    "Currently, I'm focused on sharpening my engineering skills, building better products, and exploring new ideas across software and technology.",
+    "I feel comfortable working with the MERN/PERN stack, Next.js, and TypeScript – it's where I enjoy working the most. I'm always exploring better tools and workflows to be more productive (I'm a productivity enthusiast too).",
   links: [{ label: "More About Me", href: "/about", icon: "user" }],
 }
 
@@ -22,8 +22,8 @@ export const ABOUT_PROFILE = {
   initial: "R",
   name: "Rabbi",
   role: "Software Developer",
-  image: "/desk.png",
-  // image: "/my-desk.jpg",
+  // image: "/desk2.jpg",
+  image: "/my-desk.jpg",
 }
 
 export const ABOUT_NOW = {
@@ -42,7 +42,7 @@ export const ABOUT_EXPERIENCE = {
 export const ABOUT_WORK = {
   badge: "What I do",
   heading: "Full-stack web development.",
-  sub: "I build websites and web apps from the database to the screen, and mobile and desktop apps when a project needs them.",
+  sub: "I build websites and web apps from the database to the screen.",
 }
 
 export const ABOUT_TOP = {
@@ -84,15 +84,15 @@ export const ABOUT_STORY = {
     en: `
 📱 On March 31, 2016, I bought an old keypad phone from a neighbor for 20 BDT, and that was when my phone usage began. After that, I used many keypad phones, and I was a fan of Java phones because I could install additional apps and games on them. Around 2017, 2018, and 2019, I searched  🔍 YouTube and Google for things like how to create apps & websites, how to hack Facebook accounts, and so on.
 
-🕵️ In late 2019, I naturally developed a huge interest in hacking. At that time, I didn't have a computer. I had an Android phone with 1 GB of RAM and 8 GB of internal storage. I used that phone and enjoyed using it. 
+🕵️ In late 2019, I naturally developed a huge interest in hacking. At that time, I didn't have a computer. I had an Android phone with 1 GB of RAM and 8 GB of internal storage. I used that phone and enjoyed using it.
 
 From Late 2019 - end of 2020 I learned about hacking social media accounts and Android phones through YouTube. I hacked many people's accounts through phishing and also hacked Android phones by tricking them to install malware.
 
-💡 In 2020, I taught that hacking shouldn't be my career. It didn't sound good to say, "My profession: Hacking // I'm a hacker." (my taught was funney but it's true) Instead, I decided to build a career in web development. 
+💡 In 2020, I taught that hacking shouldn't be my career. It didn't sound good to say, "My profession: Hacking // I'm a hacker." (my taught was funney but it's true) Instead, I decided to build a career in web development.
 
-🛠️ During this journey, I was introduced to Termux (a terminal for Android), Bash scripting, GitHub, malware, keyloggers, brute-force attacks, and programming. I was especially impressed ✨ by HTML, which I learned about from my textbook, and I was fascinated by HTML code and its output. 
+🛠️ During this journey, I was introduced to Termux (a terminal for Android), Bash scripting, GitHub, malware, keyloggers, brute-force attacks, and programming. I was especially impressed ✨ by HTML, which I learned about from my textbook, and I was fascinated by HTML code and its output.
 
-🔓 I also rooted my Android phone around September 2020 and used many Wi-Fi hacking apps. I remember accessing a Wi-Fi router's admin panel without a password through what I believe was session or cookie hijacking. I also did things for fun, such as disconnecting everyone else from a Wi-Fi network after connecting to it myself, allowing me to use the internet at full speed. When people blocked my device from their Wi-Fi networks, I changed my MAC address using a MAC changer app from the Play Store. 
+🔓 I also rooted my Android phone around September 2020 and used many Wi-Fi hacking apps. I remember accessing a Wi-Fi router's admin panel without a password through what I believe was session or cookie hijacking. I also did things for fun, such as disconnecting everyone else from a Wi-Fi network after connecting to it myself, allowing me to use the internet at full speed. When people blocked my device from their Wi-Fi networks, I changed my MAC address using a MAC changer app from the Play Store.
 
 ⚙️ I used Xposed modules and modified my low-budget phone to make it look and feel like a premium device. However, because of these modifications, my device went into a boot loop multiple times, and I had to visit a computer shop to get it flashed. 🔄
 
@@ -104,7 +104,7 @@ From Late 2019 - end of 2020 I learned about hacking social media accounts and A
 
 🎯 After getting a clear idea of the roadmap, I planned to start learning web development after my academic exams. My exams ended in December 20, 2021, and I started with a Git tutorial from the "Learn with Sumit" YouTube channel. However, I couldn't maintain consistency because I was still a beginner. So, after that day, I drifted away from studying.
 
-🚀 Then, after two and a half months, on March 5, 2022, I finally kick-started my journey with HTML. And I'm still learning...! 🌱    
+🚀 Then, after two and a half months, on March 5, 2022, I finally kick-started my journey with HTML. And I'm still learning...! 🌱
     `,
     bn: `
 🚀 Tech-এ আমার যাত্রা (My Journey in Tech)
@@ -132,7 +132,7 @@ From Late 2019 - end of 2020 I learned about hacking social media accounts and A
 
 🎯 Roadmap সম্পর্কে পরিষ্কার ধারণা পাওয়ার পর আমি সিদ্ধান্ত নিলাম, আমার academic exams শেষ হলে web development শেখা শুরু করব। ২০ ডিসেম্বর, ২০২১-এ আমার exams শেষ হয় এবং আমি "Learn with Sumit" YouTube channel থেকে একটি Git tutorial দিয়ে শুরু করি। কিন্তু তখনো আমি beginner ছিলাম, তাই ধারাবাহিকতা বজায় রাখতে পারিনি। ফলে, সেদিনের পর থেকে ধীরে ধীরে পড়াশোনা থেকে দূরে সরে যাই।
 
-🚀 এরপর আড়াই মাস পর, ৫ মার্চ, ২০২২ সালে, অবশেষে আমি HTML দিয়ে আমার যাত্রা শুরু করি। আর এখনো শিখে চলেছি...! 🌱    
+🚀 এরপর আড়াই মাস পর, ৫ মার্চ, ২০২২ সালে, অবশেষে আমি HTML দিয়ে আমার যাত্রা শুরু করি। আর এখনো শিখে চলেছি...! 🌱
     `,
   },
 }

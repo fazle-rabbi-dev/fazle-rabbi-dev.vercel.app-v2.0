@@ -1,9 +1,7 @@
 import Link from "next/link"
 import {
   Briefcase,
-  CalendarCheck,
   Globe,
-  GraduationCap,
   ShieldCheck,
   Smartphone,
   Store,
@@ -21,14 +19,12 @@ const BUILD_ICONS = {
   briefcase: Briefcase,
   store: Store,
   smartphone: Smartphone,
-  graduation: GraduationCap,
-  calendar: CalendarCheck,
 } as const
 
 const CHIP_STYLES = [
   "top-[10%] left-[6%] -rotate-6",
   "top-[10%] right-[4%] rotate-6",
-  "top-[36%] left-[10%] rotate-3",
+  "top-[36%] left-[7%] rotate-3",
   "top-[36%] right-[7%] -rotate-3",
 ]
 
@@ -60,13 +56,13 @@ export function Hero() {
         </h1>
 
         {/* Sub copy */}
-        <p className="mx-auto mt-6 max-w-[550px] text-lg">
+        <p className="mx-auto mt-6 max-w-[580px] text-lg">
           <span className="font-semibold">
-            I build websites and web apps with logins, payments and live
+            I build websites and web apps with logins, payments and AI
             features.{" "}
           </span>
           <span className="text-muted-foreground">
-            Built with AI agents, reviewed by me, then tested and deployed.
+            I help businesses and individuals turn their ideas into fully functional web products.
           </span>
         </p>
 
@@ -120,11 +116,11 @@ export function Hero() {
                 return (
                   <span
                     key={item.label}
-                    className="flex items-center gap-3 text-xl font-bold tracking-tight whitespace-nowrap"
+                    className="flex items-center gap-3 text-base tracking-wider whitespace-nowrap"
                   >
                     <span
                       aria-hidden
-                      className="flex size-9 items-center justify-center rounded-full bg-blue-600/10"
+                      className="flex size-7 items-center justify-center rounded-full bg-blue-600/10"
                     >
                       <Icon aria-hidden className="size-4 text-blue-600" />
                     </span>
