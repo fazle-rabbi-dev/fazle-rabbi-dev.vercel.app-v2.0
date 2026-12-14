@@ -27,4 +27,10 @@ export const FOOTER_SOCIALS: FooterSocial[] = [
     href: "https://www.linkedin.com/in/fazlerabbidev",
     handle: "@fazlerabbidev",
   },
+  {
+    label: "Facebook",
+    brand: "facebook",
+    href: "https://facebook.com/fazlerabbidev",
+    handle: "/fazlerabbidev",
+  },
 ]
