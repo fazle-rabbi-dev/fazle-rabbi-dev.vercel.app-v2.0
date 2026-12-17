@@ -23,7 +23,7 @@ export const CONTACT_METHODS: ContactMethod[] = [
   },
   {
     label: "whatsapp",
-    value: "fazlerabbi_dev",
+    value: "fazle_rabbi_0x7d2",
     href: hero_profile.whatsapp,
     external: true,
   },
