@@ -5,6 +5,7 @@ import {
   ShieldCheck,
   Smartphone,
   Store,
+  TriangleAlert,
 } from "lucide-react"
 
 import { HERO_BADGE, HERO_BUILD_ITEMS, HERO_CHIPS } from "@/constants/hero"
@@ -39,8 +40,25 @@ export function Hero() {
       />
 
       <div className="relative mx-auto flex max-w-4xl flex-col pb-20 text-center sm:px-6">
+        {/* Deprecation notice */}
+        <p
+          role="note"
+          className="mx-auto mt-8 flex w-full max-w-xl items-start gap-3.5 rounded-2xl border border-amber-500/40 bg-gradient-to-r from-amber-500/15 via-orange-400/10 to-amber-500/15 px-5 py-4 text-left text-sm text-amber-950 shadow-sm ring-1 ring-amber-500/15 sm:items-center sm:px-6 sm:py-4 sm:text-base dark:border-amber-400/30 dark:text-amber-100 dark:ring-amber-400/10"
+        >
+          <span
+            aria-hidden
+            className="flex size-9 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-amber-700 dark:bg-amber-400/15 dark:text-amber-300"
+          >
+            <TriangleAlert className="size-4.5" />
+          </span>
+          <span className="leading-relaxed">
+            <span className="font-bold">Heads up:</span> This portfolio site is
+            deprecated and will be rebuilt next February.
+          </span>
+        </p>
+
         {/* Availability badge */}
-        <p className="mx-auto flex-center w-fit gap-2 rounded-full border border-border bg-background px-4 py-1.5 text-xs shadow-sm sm:text-sm">
+        <p className="mx-auto mt-6 flex-center w-fit gap-2 rounded-full border border-border bg-background px-4 py-1.5 text-xs shadow-sm sm:text-sm">
           <span className="font-bold">{HERO_BADGE.role}</span>
           <span aria-hidden className="size-2 rounded-full bg-green-500" />
           <span className="hidden text-muted-foreground xsm:block">
